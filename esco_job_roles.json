@@ -1,0 +1,339 @@
+{
+  "Technology & IT": {
+    "subroles": {
+      "Web Developer": {
+        "skills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Node.js"
+        ],
+        "sections": [
+          "Projects",
+          "Technical Skills"
+        ]
+      },
+      "Software Engineer": {
+        "skills": [
+          "Java",
+          "Python",
+          "C++",
+          "OOP",
+          "System Design"
+        ],
+        "sections": [
+          "Projects",
+          "Experience"
+        ]
+      },
+      "Mobile App Developer": {
+        "skills": [
+          "Flutter",
+          "Android",
+          "iOS",
+          "Kotlin",
+          "Swift"
+        ],
+        "sections": [
+          "Projects",
+          "Certifications"
+        ]
+      },
+      "DevOps Engineer": {
+        "skills": [
+          "Docker",
+          "CI/CD",
+          "AWS",
+          "Kubernetes"
+        ],
+        "sections": [
+          "Certifications",
+          "Experience"
+        ]
+      },
+      "Data Scientist": {
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "Statistics",
+          "Pandas",
+          "Scikit-learn"
+        ],
+        "sections": [
+          "Projects",
+          "Certifications"
+        ]
+      }
+    }
+  },
+  "Business, Data & Product": {
+    "subroles": {
+      "Business Analyst": {
+        "skills": [
+          "Excel",
+          "SQL",
+          "Power BI",
+          "Stakeholder Management"
+        ],
+        "sections": [
+          "Projects",
+          "Experience"
+        ]
+      },
+      "Product Manager": {
+        "skills": [
+          "Roadmaps",
+          "User Stories",
+          "Agile",
+          "Wireframing"
+        ],
+        "sections": [
+          "Projects",
+          "Certifications"
+        ]
+      },
+      "Digital Marketing Specialist": {
+        "skills": [
+          "SEO",
+          "Google Ads",
+          "Analytics",
+          "Social Media"
+        ],
+        "sections": [
+          "Projects",
+          "Campaign Results"
+        ]
+      }
+    }
+  },
+  "Finance & Accounting": {
+    "subroles": {
+      "Financial Analyst": {
+        "skills": [
+          "Excel",
+          "Forecasting",
+          "Budgeting",
+          "Financial Modeling"
+        ],
+        "sections": [
+          "Projects",
+          "Certifications"
+        ]
+      },
+      "Accountant": {
+        "skills": [
+          "Tally",
+          "GST",
+          "Tax Filing",
+          "Reconciliation"
+        ],
+        "sections": [
+          "Experience",
+          "Certifications"
+        ]
+      }
+    }
+  },
+  "Engineering": {
+    "subroles": {
+      "Civil Engineer": {
+        "skills": [
+          "AutoCAD",
+          "Site Supervision",
+          "Quantity Surveying"
+        ],
+        "sections": [
+          "Projects",
+          "Certifications"
+        ]
+      },
+      "Mechanical Engineer": {
+        "skills": [
+          "SolidWorks",
+          "HVAC",
+          "Thermodynamics"
+        ],
+        "sections": [
+          "Projects",
+          "Experience"
+        ]
+      },
+      "Electrical Engineer": {
+        "skills": [
+          "SCADA",
+          "PLC",
+          "Power Systems"
+        ],
+        "sections": [
+          "Projects",
+          "Certifications"
+        ]
+      }
+    }
+  },
+  "Healthcare & Medical": {
+    "subroles": {
+      "Lab Technician": {
+        "skills": [
+          "Sample Handling",
+          "Microscopy",
+          "Sterilization"
+        ],
+        "sections": [
+          "Certifications",
+          "Experience"
+        ]
+      },
+      "Medical Coder": {
+        "skills": [
+          "ICD",
+          "CPT",
+          "Medical Terminology"
+        ],
+        "sections": [
+          "Certifications",
+          "Experience"
+        ]
+      },
+      "Pharmacist": {
+        "skills": [
+          "Prescription Review",
+          "Inventory",
+          "Medical Knowledge"
+        ],
+        "sections": [
+          "Certifications",
+          "Experience"
+        ]
+      }
+    }
+  },
+  "Education & Training": {
+    "subroles": {
+      "School Teacher": {
+        "skills": [
+          "Classroom Management",
+          "Lesson Planning",
+          "Subject Expertise"
+        ],
+        "sections": [
+          "Education",
+          "Experience"
+        ]
+      },
+      "College Lecturer": {
+        "skills": [
+          "Research",
+          "Curriculum Development",
+          "Seminar Presentation"
+        ],
+        "sections": [
+          "Publications",
+          "Experience"
+        ]
+      },
+      "Online Tutor": {
+        "skills": [
+          "Zoom",
+          "Content Creation",
+          "Assessment Design"
+        ],
+        "sections": [
+          "Experience",
+          "Certifications"
+        ]
+      }
+    }
+  },
+  "Law & Public Services": {
+    "subroles": {
+      "Lawyer": {
+        "skills": [
+          "Legal Research",
+          "Court Filing",
+          "Contract Drafting"
+        ],
+        "sections": [
+          "Cases",
+          "Certifications"
+        ]
+      },
+      "Legal Consultant": {
+        "skills": [
+          "Compliance",
+          "Policy Review",
+          "Litigation Support"
+        ],
+        "sections": [
+          "Certifications",
+          "Experience"
+        ]
+      }
+    }
+  },
+  "Design & Creative Arts": {
+    "subroles": {
+      "Graphic Designer": {
+        "skills": [
+          "Photoshop",
+          "Illustrator",
+          "Branding",
+          "Typography"
+        ],
+        "sections": [
+          "Portfolio",
+          "Projects"
+        ]
+      },
+      "Animator": {
+        "skills": [
+          "After Effects",
+          "Storyboarding",
+          "Motion Design"
+        ],
+        "sections": [
+          "Projects",
+          "Certifications"
+        ]
+      },
+      "Video Editor": {
+        "skills": [
+          "Premiere Pro",
+          "Final Cut",
+          "Audio Sync"
+        ],
+        "sections": [
+          "Projects",
+          "Portfolio"
+        ]
+      }
+    }
+  },
+  "Sales & Marketing": {
+    "subroles": {
+      "Sales Executive": {
+        "skills": [
+          "Lead Generation",
+          "CRM",
+          "Negotiation"
+        ],
+        "sections": [
+          "Experience",
+          "Achievements"
+        ]
+      },
+      "Customer Support": {
+        "skills": [
+          "Ticketing Tools",
+          "Communication",
+          "Issue Resolution"
+        ],
+        "sections": [
+          "Experience",
+          "Certifications"
+        ]
+      }
+    }
+  }
+}

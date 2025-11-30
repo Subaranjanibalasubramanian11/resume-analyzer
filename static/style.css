@@ -1,0 +1,47 @@
+/* static/style.css */
+body.bg-gradient {
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border-radius: 20px;
+    background-color: #ffffff;
+}
+
+.table {
+    background-color: #f8f9fa;
+}
+
+h1, h3 {
+    font-weight: bold;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.table th, .table td {
+    vertical-align: middle !important;
+    text-align: left;
+}
+
+.badge.bg-primary {
+    font-size: 1rem;
+    padding: 8px 14px;
+}
+
+.badge.bg-info {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+}
+
+ul.list-unstyled li {
+    margin-bottom: 5px;
+}
+

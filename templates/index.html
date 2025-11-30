@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Analyzer AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f7d9e3, #d0e9f6);
+            font-family: 'Poppins', sans-serif;
+            padding: 20px;
+        }
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            max-width: 850px;
+            margin: auto;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #6a0572;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+        label {
+            font-weight: 500;
+        }
+        .btn-primary {
+            background-color: #6a0572;
+            border: none;
+            padding: 10px 30px;
+            border-radius: 30px;
+        }
+        .btn-primary:hover {
+            background-color: #4e034f;
+        }
+        .result-box {
+            background-color: #f1f8ff;
+            border-left: 6px solid #6a0572;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center">Resume Analyzer AI</h1>
+
+        <form action="/" method="POST" enctype="multipart/form-data">
+            <div class="mb-4">
+                <label for="resumes" class="form-label">Upload Your Resume (PDF):</label>
+                <input type="file" class="form-control" id="resumes" name="resumes" multiple required accept=".pdf">
+            </div>
+            <div class="mb-4">
+                <label for="job_role" class="form-label">Select Job Role:</label>
+                <select class="form-select" id="job_role" name="job_role" required>
+                    <option value="auto">🔍 Auto Detect from Resume</option>
+                    {% for category, data in job_roles.items() %}
+                        <optgroup label="{{ category }}">
+                            {% for subrole in data.subroles.keys() %}
+                                <option value="{{ subrole }}">{{ subrole }}</option>
+                            {% endfor %}
+                        </optgroup>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary">Analyze Resume</button>
+            </div>
+        </form>
+
+        {% if results %}
+        <div class="mt-5">
+            <h3 class="text-center">Analysis Results</h3>
+            {% for res in results %}
+            <div class="result-box">
+                <h5>📄 {{ res.filename }}</h5>
+                <p><strong>Job Role:</strong> {{ res.job_role }}</p>
+                <p><strong>Grade:</strong> {{ res.grade }}</p>
+                <p><strong>Skills:</strong> {{ res.skills }}</p>
+                <p><strong>Technical Achievements:</strong> {{ res.technical_achievements }}</p>
+                <p><strong>Non-Technical Achievements:</strong> {{ res.non_technical_achievements }}</p>
+                <p><strong>Soft Skills:</strong> {{ res.soft_skills }}</p>
+                <p><strong>Projects:</strong> {{ res.projects }}</p>
+                <p><strong>Missing Sections:</strong> {{ res.missing_sections }}</p>
+                <p><strong>Suggestions:</strong>
+                    <ul>
+                    {% for suggestion in res.suggestions %}
+                        <li>{{ suggestion }}</li>
+                    {% endfor %}
+                    </ul>
+                </p>
+                <p><strong>Feedback:</strong> {{ res.feedback }}</p>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
